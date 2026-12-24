@@ -1,6 +1,6 @@
 [package]
 name = "iio-mango"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "Rotate the screen in mango from the accelerometer orientation"
 rust-version = "1.89"
