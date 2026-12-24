@@ -13,9 +13,17 @@ Install `iio-sensor-proxy` and `wlr-randr` first:
 - **NixOS**: set `hardware.sensor.iio.enable = true;` and add `pkgs.wlr-randr` to `environment.systemPackages`
 - **Other distributions**: [iio-sensor-proxy](https://gitlab.freedesktop.org/hadess/iio-sensor-proxy) and [wlr-randr](https://gitlab.freedesktop.org/emersion/wlr-randr)
 
-Then
+Then install the daemon:
 
 ```sh
+cargo install --locked iio-mango
+```
+
+Or build it from source:
+
+```sh
+git clone https://github.com/iceyio/iio-mango.git
+cd iio-mango
 cargo install --locked --path .
 ```
 
